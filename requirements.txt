@@ -1,0 +1,27 @@
+
+# Configuration
+python-dotenv
+
+# LLM inference
+transformers>=5.0
+accelerate
+gguf>=0.10.0
+safetensors
+
+# LangChain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+
+# Embeddings and vector database
+faiss-cpu
+sentence-transformers
+
+# Document processing
+pypdf
+docx2txt
+chardet
+
+# HTTP requests
+requests
