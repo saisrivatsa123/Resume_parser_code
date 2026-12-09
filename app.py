@@ -7,7 +7,7 @@ import time
 import zipfile
 from collections import deque
 from contextlib import contextmanager
-
+from pyngrok import ngrok
 from pathlib import Path
 from threading import Lock, BoundedSemaphore
 from functools import lru_cache
@@ -630,9 +630,23 @@ def home():
 # Run application
 # --------------------------------------------------
 
-if __name__ == "__main__":
+# if __name__ == "__main__":
 
+#     import uvicorn
+
+#     uvicorn.run(
+#         app,
+#         host="0.0.0.0",
+#         port=7860,
+#         workers=1
+#     )
+if __name__ == "__main__":
     import uvicorn
+
+    public_url = ngrok.connect(7860)
+
+    print(f"Public URL: {public_url}")
+    print(f"Swagger: {public_url}/docs")
 
     uvicorn.run(
         app,

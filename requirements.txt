@@ -3,9 +3,9 @@
 python-dotenv
 
 # LLM inference
-transformers>=5.0
+transformers
 accelerate
-gguf>=0.10.0
+gguf
 safetensors
 
 # LangChain
@@ -13,6 +13,7 @@ langchain-core
 langchain-community
 langchain-huggingface
 langchain-text-splitters
+llama-cpp-python
 
 # Embeddings and vector database
 faiss-cpu
@@ -25,3 +26,6 @@ chardet
 
 # HTTP requests
 requests
+
+fastapi[standard]
+pyngrok
