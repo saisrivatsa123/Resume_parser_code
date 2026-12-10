@@ -13,7 +13,7 @@ langchain-core
 langchain-community
 langchain-huggingface
 langchain-text-splitters
-llama-cpp-python
+openvino-genai
 
 # Embeddings and vector database
 faiss-cpu
@@ -29,3 +29,5 @@ requests
 
 fastapi[standard]
 pyngrok
+
+jupyter

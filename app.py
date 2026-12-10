@@ -53,13 +53,14 @@ from langchain_core.runnables import (
 )
 
 from model_loader import get_llm
+# from openvino_loader import get_llm
 
 
 # --------------------------------------------------
 # Configuration
 # --------------------------------------------------
 
-load_dotenv()
+load_dotenv(r'D:\MyFiles\MyCodes\GitHub\Portfolio\.env',  encoding="utf-16")
 
 # Prevent resume data from being sent to LangSmith
 os.environ["LANGSMITH_TRACING"] = "false"
@@ -610,7 +611,8 @@ def health():
         "model_format": "GGUF",
         "model_precision": "F16",
         "model_source": "GitHub",
-        "inference_engine": "ChatLlamaCpp",
+        # "inference_engine": "ChatLlamaCpp",
+        "inference_engine": "OpenVINO GenAI",
         "active_resume_sessions": active_sessions,
         "authentication_configured": bool(API_KEY)
     }
